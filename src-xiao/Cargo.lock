@@ -555,7 +555,7 @@ dependencies = [
 [[package]]
 name = "xiao"
 version = "1.0.0"
-source = "git+https://github.com/TwintailTeam/xiao#878e2172c16be070fb2ebe673284cf12568b0a2d"
+source = "git+https://github.com/TwintailTeam/xiao#a48cb8ac0a236c4d058f82c340c8eb35e69fd32e"
 dependencies = [
  "cxx",
  "cxx-qt",
@@ -578,7 +578,7 @@ dependencies = [
 [[package]]
 name = "xiao-build"
 version = "1.0.0"
-source = "git+https://github.com/TwintailTeam/xiao#878e2172c16be070fb2ebe673284cf12568b0a2d"
+source = "git+https://github.com/TwintailTeam/xiao#a48cb8ac0a236c4d058f82c340c8eb35e69fd32e"
 dependencies = [
  "cxx-qt-build",
  "qt-build-utils",
